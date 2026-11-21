@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.51, November 21, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.52, November 21, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
-      <span class="release-version">8.1.51</span>
+      <span class="release-version">8.1.52</span>
       <span class="release-date">November 21, 2026</span>
       <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">The manual: an IP evidence review step by step</h2>
+    <p class="release-lede">8.1.52 -- The manual now walks through an IP evidence review from the first menu to the saved report, and explains a scan that waits on a model too large for its GPU. Chapter 12 shows each step of an IP evidence review, with the Windows commands: start Ghost with the review's profile, choose Local directory, answer n to the new-project offer, and choose Points of Interest Scan. Chapter 13 explains a scan that sits on its first pass because the model and its whole context window do not fit in the GPU's memory, and the one line in config.yaml that fixes it. Nothing Ghost does has changed.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
+      <span class="release-version">8.1.51</span>
+      <span class="release-date">November 21, 2026</span>
     </div>
     <h2 class="release-headline">Ask about Ghost answers the questions it used to turn away</h2>
     <p class="release-lede">8.1.51 -- Ask about Ghost now asks your model whenever a question is about Ghost, judged by its words, so "Where is my report?" gets an answer. Whether a question was about Ghost was decided by how closely its best match in the manual scored, and that score moves as the manual grows. "Where is my report?" and "What are rates?" were answered "not covered" without the model being asked. Ghost now asks your model whenever at least half of a question's main words are words its manual, error messages or screen help use, and always for a message from its list of error messages. When the manual does not answer the question, it says so rather than guess.</p>
