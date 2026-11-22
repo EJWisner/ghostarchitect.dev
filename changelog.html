@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.52, November 21, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.53, November 22, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.53</span>
+      <span class="release-date">November 22, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A revoked device or API key stays revoked</h2>
+    <p class="release-lede">8.1.53 -- Every change to Ghost's user list, settings and keys now reads the file itself, inside its lock, so one Ghost process can no longer write an old copy back over another's change. Each change read the file through a copy Ghost kept in memory and trusted that copy whenever the file's time stamp had not moved, and two writes close together often leave the time stamp where it was. A revoked device token or API key could work again, a suspended user or a role change could be undone, a removed webhook could come back, and zero-egress could be switched back off. Every one of these changes now reads the file itself, inside its lock. The Admin Console's settings screens write only the settings they ask about, so a change made meanwhile in another session or on the portal is kept. A lock left behind by a restart is no longer waited out, and the time a user was last active is written at most once a minute.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.52</span>
       <span class="release-date">November 21, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">The manual: an IP evidence review step by step</h2>
     <p class="release-lede">8.1.52 -- The manual now walks through an IP evidence review from the first menu to the saved report, and explains a scan that waits on a model too large for its GPU. Chapter 12 shows each step of an IP evidence review, with the Windows commands: start Ghost with the review's profile, choose Local directory, answer n to the new-project offer, and choose Points of Interest Scan. Chapter 13 explains a scan that sits on its first pass because the model and its whole context window do not fit in the GPU's memory, and the one line in config.yaml that fixes it. Nothing Ghost does has changed.</p>
