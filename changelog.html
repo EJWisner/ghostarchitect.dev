@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.62, November 28, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.63, November 29, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.63</span>
+      <span class="release-date">November 29, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A data folder on a disk that did not mount is refused, never taken for a new install</h2>
+    <p class="release-lede">8.1.63 -- If the disk that holds Ghost Architect&trade; Local's data does not mount, backups, the health check and updates now stop and say so, instead of treating the empty folder as a new install. Until now, a data folder on a separate disk that failed to mount looked like a fresh install: Ghost wrote new settings into the empty folder, the scheduled backup backed up that stand-in, the health check said healthy, and an update went on without a backup of your real data. Now every backup leaves a small record outside the data folder, and with it a missing data folder or a missing backup key is refused with a sentence that begins "No backup was made:" and says the disk may not be mounted. If you start over on purpose with a new data folder, run the new ghost --clear-backup-mark command. If your disk was away under an earlier release, mount it before you update, check that the data folder is this hub's, then run ghost --clear-backup-mark and ghost --backup.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.62</span>
       <span class="release-date">November 28, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A change saved to a file Ghost cannot read is refused, not written over the file</h2>
     <p class="release-lede">8.1.62 -- When a settings file in the data folder cannot be read, Ghost Architect&trade; Local now refuses to save over it and says why, instead of writing the defaults over your model and server settings. Until now, a config.yaml that could not be read (its permissions changed, the disk returned an error, or a hand edit left text that is not valid YAML) was read as the defaults, and the next small change saved to it wrote those defaults over the file. Now only a file that is not there counts as missing: a change to a file that is there and cannot be read is refused, the file is left exactly as it was, and one sentence names the file and why. The same holds for settings.yaml and the product's other records. A scan never starts on a model you did not choose, a replaced hub still steps down, and a spoke or a peer hub is told what went wrong on the hub in the product's own words, never with a place on the hub. If you see a sentence that begins "Ghost Architect&trade; Local did not save", make the file it names readable again, or restore it from a backup.</p>
