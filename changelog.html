@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.63, November 29, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.64, November 29, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
-      <span class="release-version">8.1.63</span>
+      <span class="release-version">8.1.64</span>
       <span class="release-date">November 29, 2026</span>
       <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A finding is resolved when its code changes, not when a scan misses it</h2>
+    <p class="release-lede">8.1.64 -- Remediation velocity and the weekly emails now count a finding as fixed only when its code changed or its file was removed, not whenever a later scan happened not to raise it. Until now, a finding counted as resolved whenever a later scan of the same kind did not raise it, so findings a scan simply missed in code nobody had touched read as quick fixes, and on unchanged code the Executive Weekly could say most findings were resolved within 30 days. Now a later scan that analyzed the finding's file must find the code on its confirmed line changed, or the file removed. Formatting, renames and moves are not fixes, and a scan that did not analyze the file does not judge the finding. A finding a later scan analyzed and did not raise, on unchanged code, is now a figure of its own, not raised again, counted neither as open nor as resolved. After you update, your resolved counts and average days to resolve may go down: that is expected, because findings recorded as resolved only because a scan missed them are now shown as not raised again. Also fixed: in a YAML file, a quoted password that held a space and # together with an escaped quote, or a quote written twice, had the part after them sent unredacted. Such a value is now read the way YAML reads it and hidden whole, and a quote written twice in other files (C#, VB, SQL, PowerShell) is read as part of the value too. Nothing that was hidden before is shown now.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
+      <span class="release-version">8.1.63</span>
+      <span class="release-date">November 29, 2026</span>
     </div>
     <h2 class="release-headline">A data folder on a disk that did not mount is refused, never taken for a new install</h2>
     <p class="release-lede">8.1.63 -- If the disk that holds Ghost Architect&trade; Local's data does not mount, backups, the health check and updates now stop and say so, instead of treating the empty folder as a new install. Until now, a data folder on a separate disk that failed to mount looked like a fresh install: Ghost wrote new settings into the empty folder, the scheduled backup backed up that stand-in, the health check said healthy, and an update went on without a backup of your real data. Now every backup leaves a small record outside the data folder, and with it a missing data folder or a missing backup key is refused with a sentence that begins "No backup was made:" and says the disk may not be mounted. If you start over on purpose with a new data folder, run the new ghost --clear-backup-mark command. If your disk was away under an earlier release, mount it before you update, check that the data folder is this hub's, then run ghost --clear-backup-mark and ghost --backup.</p>
