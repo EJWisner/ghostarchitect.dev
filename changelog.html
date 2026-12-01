@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.64, November 29, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.65, November 30, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.65</span>
+      <span class="release-date">November 30, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A finished scan always saves its report, and says where</h2>
+    <p class="release-lede">8.1.65 -- Every scan now saves its report the moment it finishes and shows the full path of each file. There is no save question any more. Until now, an interactive scan asked whether to save its report and wrote it only after someone answered. A long scan that finished with nobody at the screen, or that the idle sign-in check closed first, left no report. Now the report is saved before any question or sign-in check, and the screen says exactly where it is. A report you do not want can simply be deleted. The idle sign-in check also no longer treats a running scan as idle, an empty answer at its prompt asks again instead of closing the program, and the project record and audit log now name only report files that exist.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.64</span>
       <span class="release-date">November 29, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A finding is resolved when its code changes, not when a scan misses it</h2>
     <p class="release-lede">8.1.64 -- Remediation velocity and the weekly emails now count a finding as fixed only when its code changed or its file was removed, not whenever a later scan happened not to raise it. Until now, a finding counted as resolved whenever a later scan of the same kind did not raise it, so findings a scan simply missed in code nobody had touched read as quick fixes, and on unchanged code the Executive Weekly could say most findings were resolved within 30 days. Now a later scan that analyzed the finding's file must find the code on its confirmed line changed, or the file removed. Formatting, renames and moves are not fixes, and a scan that did not analyze the file does not judge the finding. A finding a later scan analyzed and did not raise, on unchanged code, is now a figure of its own, not raised again, counted neither as open nor as resolved. After you update, your resolved counts and average days to resolve may go down: that is expected, because findings recorded as resolved only because a scan missed them are now shown as not raised again. Also fixed: in a YAML file, a quoted password that held a space and # together with an escaped quote, or a quote written twice, had the part after them sent unredacted. Such a value is now read the way YAML reads it and hidden whole, and a quote written twice in other files (C#, VB, SQL, PowerShell) is read as part of the value too. Nothing that was hidden before is shown now.</p>
