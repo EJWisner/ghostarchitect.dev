@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.65, November 30, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.66, December 2, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.66</span>
+      <span class="release-date">December 2, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">Scanning the same project again reuses the passes you already ran</h2>
+    <p class="release-lede">8.1.66 -- A scan run again, for example after you install a newer version, now keeps its plan whenever it still fits the model and reuses every pass whose files have not changed. Until now, a scan of the same project run again reused its earlier passes only when the model's window came out exactly the same, so a long review run again after an update could take as long as the first time. Now the stored plan is kept whenever it still fits, every pass whose files have not changed is reused, and the report says how many. A different model, a different profile, changed files or a plan that no longer fits still make it plan again, and the report says so. A scan paused by an update now says plainly whether it will pick up at its saved pass or start again, and why. This release also moves the cross-spawn and node-forge libraries to their fixed versions for two advisories published on December 1; Ghost never runs the part of cross-spawn the critical one concerns.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.65</span>
       <span class="release-date">November 30, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A finished scan always saves its report, and says where</h2>
     <p class="release-lede">8.1.65 -- Every scan now saves its report the moment it finishes and shows the full path of each file. There is no save question any more. Until now, an interactive scan asked whether to save its report and wrote it only after someone answered. A long scan that finished with nobody at the screen, or that the idle sign-in check closed first, left no report. Now the report is saved before any question or sign-in check, and the screen says exactly where it is. A report you do not want can simply be deleted. The idle sign-in check also no longer treats a running scan as idle, an empty answer at its prompt asks again instead of closing the program, and the project record and audit log now name only report files that exist.</p>
