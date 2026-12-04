@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.68, December 3, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.69, December 3, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
-      <span class="release-version">8.1.68</span>
+      <span class="release-version">8.1.69</span>
       <span class="release-date">December 3, 2026</span>
       <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A file that masks secrets is not counted as holding them, and a long scan on a Windows laptop stays awake</h2>
+    <p class="release-lede">8.1.69 -- Secrets Found now counts real secrets, not the masked keys and secret-finding patterns that protect them, and a long scan on a Windows laptop no longer goes to sleep without a word. Until now, Recon counted an already-masked key, or a regular expression written to find secrets, as a live secret. Now those are listed separately under Not counted, by file and line, and are still replaced before any model sees the code. A real key in the same file is still found and counted, and anything that is not clearly masked or a pattern is counted. On a Windows laptop, a scan expected to run longer than about 30 minutes now says in one sentence whether closing the lid will pause it, and which setting keeps it running while plugged in. A background or queued scan now keeps the computer awake while it runs, as a terminal scan always has.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
+      <span class="release-version">8.1.68</span>
+      <span class="release-date">December 3, 2026</span>
     </div>
     <h2 class="release-headline">An ending evaluation says how to buy, and ends when it says it does</h2>
     <p class="release-lede">8.1.68 -- Every screen that reports an evaluation ending names the way to buy, and an ended evaluation runs Recon only, whatever path a scan takes. Until now, an evaluation that ended told the person to contact an administrator, which for an evaluator is themselves, and the portal showed nothing. Now the command line, the portal band and the grace and expired messages name the pricing page and the way to buy, in plain words. An ended evaluation now runs Recon only on every path: a scan carried on after an update, a scan restarted by hand, and a spoke whose hub cannot be reached all stop on the evaluation's end date. Deleting the license file or the data folder no longer starts a fresh evaluation, and reinstalling during an evaluation keeps the days left, with the same end date.</p>
