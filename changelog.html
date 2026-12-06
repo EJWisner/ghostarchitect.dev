@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.70, December 4, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.71, December 5, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.71</span>
+      <span class="release-date">December 5, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A report on a small model window says plainly what it holds</h2>
+    <p class="release-lede">8.1.71 -- On a small model window, every finding a scan makes is now either written up in the report, highest severity first, or listed at its end, and the report says so in plain words. Until now, a scan on a small model window could quietly lose findings that did not fit in the report, and on very small windows end with no report at all. Now the report's findings are written in whole by Ghost Architect&trade; Local itself, highest severity first, every finding that does not fit is listed by title, severity and files, and every count in the report, the findings file, the Scan Queue and the Jira export adds up. When the model proposes joining findings, each join is checked against the code, and a joined finding lists everything it took, so nothing is folded away out of sight.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.70</span>
       <span class="release-date">December 4, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A paused scan picks up where it stopped, and keeps its plan</h2>
     <p class="release-lede">8.1.70 -- A long scan resumed after a pause or an update now picks up at its next pass instead of starting over, so finished work is never thrown away. Until now, a Points of Interest scan whose findings quoted a password from the code started over at pass 1 when it was resumed, and could lose many hours of finished passes. Now it picks up where it stopped, with the value still masked, and a scan never writes over saved progress that holds more finished passes than it does. A resumed scan on a small context window now runs the passes it was planned with, so pass 12 of 49 stays pass 12 of 49. The report states the plan it kept and whether the model's answers were complete across every run of the scan.</p>
