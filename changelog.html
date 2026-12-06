@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.71, December 5, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.72, December 6, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.72</span>
+      <span class="release-date">December 6, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A crashed scan no longer holds up the line</h2>
+    <p class="release-lede">8.1.72 -- When a scan's process crashes, the next scan in line now starts within seconds instead of waiting more than four minutes, so a busy machine keeps working. Ghost Architect&trade; Local tells a crashed scan from a live one by its process number and, on macOS and Linux, when that process started, read on two clocks, so a machine that slept or had its clock changed never frees a slot that is still in use. The crashed scan keeps its place in the line. On Windows a crashed scan is freed at once while its process number is unused, and otherwise as before. A scan stopped for an update that could not be carried on, on a machine with no email set up, is now shown on the Scan Queue and Fleet pages, with the command an administrator runs on the hub to clear it, giving a name and a reason. The audit log keeps who cleared it and why, and the update report no longer stops on it.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.71</span>
       <span class="release-date">December 5, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A report on a small model window says plainly what it holds</h2>
     <p class="release-lede">8.1.71 -- On a small model window, every finding a scan makes is now either written up in the report, highest severity first, or listed at its end, and the report says so in plain words. Until now, a scan on a small model window could quietly lose findings that did not fit in the report, and on very small windows end with no report at all. Now the report's findings are written in whole by Ghost Architect&trade; Local itself, highest severity first, every finding that does not fit is listed by title, severity and files, and every count in the report, the findings file, the Scan Queue and the Jira export adds up. When the model proposes joining findings, each join is checked against the code, and a joined finding lists everything it took, so nothing is folded away out of sight.</p>
