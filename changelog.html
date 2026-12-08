@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.72, December 6, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.73, December 7, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.73</span>
+      <span class="release-date">December 7, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A paused scan keeps its place when its findings quote a password</h2>
+    <p class="release-lede">8.1.73 -- A scan whose saved progress holds a masked password now picks up where it stopped after an update, instead of starting again at pass 1 because some file in the code is named after a value Ghost Architect&trade; Local masks. Ghost Architect&trade; Local now reads the saved findings themselves. Besides the reasons that stay as before, saved progress is set aside only when a finding in it names a file of the code by a masked name the model was given in full, names a file the code does not have, or reads differently once masked. The saved progress an OWASP Juice Shop scan left at pass 205 of 252, kept as evidence and checked against the same code, now picks up at pass 206. Nothing sent to the model and nothing in a report changes, and a masked value never reaches a saved file.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.72</span>
       <span class="release-date">December 6, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A crashed scan no longer holds up the line</h2>
     <p class="release-lede">8.1.72 -- When a scan's process crashes, the next scan in line now starts within seconds instead of waiting more than four minutes, so a busy machine keeps working. Ghost Architect&trade; Local tells a crashed scan from a live one by its process number and, on macOS and Linux, when that process started, read on two clocks, so a machine that slept or had its clock changed never frees a slot that is still in use. The crashed scan keeps its place in the line. On Windows a crashed scan is freed at once while its process number is unused, and otherwise as before. A scan stopped for an update that could not be carried on, on a machine with no email set up, is now shown on the Scan Queue and Fleet pages, with the command an administrator runs on the hub to clear it, giving a name and a reason. The audit log keeps who cleared it and why, and the update report no longer stops on it.</p>
