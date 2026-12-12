@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.75, December 10, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.76, December 11, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.76</span>
+      <span class="release-date">December 11, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">The report's places go to the findings that matter most</h2>
+    <p class="release-lede">8.1.76 -- Ghost Architect&trade; Local now checks every critical and high finding against the code before its report chooses what to write up, combines repeats by code, and computes the health score from the findings the check confirmed. A finding the code contradicts no longer takes a place from a real one: it is removed and listed with the reason. The same problem reported by several passes becomes one finding that names every place. Among findings of the same severity, confirmed findings and findings in the code your application runs come first, and a finding that claims a code flaw while citing only translation files is removed by code. On a model that reasons, a 32,000-token window now holds more findings in the report than before. The health score counts every confirmed finding, written up or not, and says what it was computed from; a finding nobody confirmed never moves it. Scores now use ghost-health-4 and are never compared with earlier ghost-health-3 scores. Severity still comes first, and every left-out finding now says whether it was checked against the code. Findings from the code checks that need no model now take their place by severity.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.75</span>
       <span class="release-date">December 10, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A finding points at the line of code it quotes</h2>
     <p class="release-lede">8.1.75 -- Ghost Architect&trade; Local now sets a finding's line to the line of the code its description quotes, found by code in the file as it was read, not taken from the model's guess. A finding that names a function and quotes the call inside it that is wrong now points at that call, not at a line that calls the function. Comments, docstrings and imports are not read for the quote, a quote must stand whole, and when the finding names a function the file declares, the quote counts only inside it. In languages whose comments are not read in full, such as PowerShell, Terraform and Lua, a finding keeps the line it had before. The findings file, SARIF and the Jira export use the same line, and a new field, anchorKind, says how each line was found. Every check, verdict and severity is decided as before, a verdict your reviewers recorded on an earlier scan still carries, and nothing sent to the model changes.</p>
