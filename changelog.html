@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.76, December 11, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.77, December 12, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.77</span>
+      <span class="release-date">December 12, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">The Mac installer says when the services did not start</h2>
+    <p class="release-lede">8.1.77 -- Ghost Architect&trade; Local now reports the portal and scheduler as started on a Mac only when macOS lists them, and hubs paired again by name no longer raise false silence alerts about their old pairings. When macOS does not start the background services, the installer says which one, what macOS said and how to start it, instead of reporting them installed and started. It offers the Mac's network name ending in .local as the hub hostname, so other machines can find the hub. A pairing removed from a hub is no longer watched for silence, and a peer takes the hub's settings and succession record again over the hub's new pairing. A peer hub that is still paired and goes quiet is reported as before.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.76</span>
       <span class="release-date">December 11, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">The report's places go to the findings that matter most</h2>
     <p class="release-lede">8.1.76 -- Ghost Architect&trade; Local now checks every critical and high finding against the code before its report chooses what to write up, combines repeats by code, and computes the health score from the findings the check confirmed. A finding the code contradicts no longer takes a place from a real one: it is removed and listed with the reason. The same problem reported by several passes becomes one finding that names every place. Among findings of the same severity, confirmed findings and findings in the code your application runs come first, and a finding that claims a code flaw while citing only translation files is removed by code. On a model that reasons, a 32,000-token window now holds more findings in the report than before. The health score counts every confirmed finding, written up or not, and says what it was computed from; a finding nobody confirmed never moves it. Scores now use ghost-health-4 and are never compared with earlier ghost-health-3 scores. Severity still comes first, and every left-out finding now says whether it was checked against the code. Findings from the code checks that need no model now take their place by severity.</p>
