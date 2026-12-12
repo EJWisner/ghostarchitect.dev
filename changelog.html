@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.74, December 9, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.75, December 10, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.75</span>
+      <span class="release-date">December 10, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A finding points at the line of code it quotes</h2>
+    <p class="release-lede">8.1.75 -- Ghost Architect&trade; Local now sets a finding's line to the line of the code its description quotes, found by code in the file as it was read, not taken from the model's guess. A finding that names a function and quotes the call inside it that is wrong now points at that call, not at a line that calls the function. Comments, docstrings and imports are not read for the quote, a quote must stand whole, and when the finding names a function the file declares, the quote counts only inside it. In languages whose comments are not read in full, such as PowerShell, Terraform and Lua, a finding keeps the line it had before. The findings file, SARIF and the Jira export use the same line, and a new field, anchorKind, says how each line was found. Every check, verdict and severity is decided as before, a verdict your reviewers recorded on an earlier scan still carries, and nothing sent to the model changes.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.74</span>
       <span class="release-date">December 9, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">Saved progress is never deleted, and a long scan keeps its passes</h2>
     <p class="release-lede">8.1.74 -- When Ghost Architect&trade; Local cannot resume a scan's saved progress, it now sets it aside instead of deleting it, and a scan started again reuses the passes it already finished. A file name the model got wrong in one finding no longer costs a scan its saved progress: the scan log names that finding, and it is judged like one from a fresh scan. Progress that cannot be resumed is set aside for 30 days: ghost --list-set-aside lists it, and ghost --restore-set-aside checks it again under the version you have and puts a copy back. A scan of code with a masked file name now keeps its plan, and passes whose findings quote a password are kept with the password masked, so restarting a long scan no longer means asking the model again from pass 1. Nothing sent to the model changes, and a masked value never reaches a saved file.</p>
