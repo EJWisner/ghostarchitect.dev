@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.73, December 7, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.74, December 9, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.74</span>
+      <span class="release-date">December 9, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">Saved progress is never deleted, and a long scan keeps its passes</h2>
+    <p class="release-lede">8.1.74 -- When Ghost Architect&trade; Local cannot resume a scan's saved progress, it now sets it aside instead of deleting it, and a scan started again reuses the passes it already finished. A file name the model got wrong in one finding no longer costs a scan its saved progress: the scan log names that finding, and it is judged like one from a fresh scan. Progress that cannot be resumed is set aside for 30 days: ghost --list-set-aside lists it, and ghost --restore-set-aside checks it again under the version you have and puts a copy back. A scan of code with a masked file name now keeps its plan, and passes whose findings quote a password are kept with the password masked, so restarting a long scan no longer means asking the model again from pass 1. Nothing sent to the model changes, and a masked value never reaches a saved file.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.73</span>
       <span class="release-date">December 7, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">A paused scan keeps its place when its findings quote a password</h2>
     <p class="release-lede">8.1.73 -- A scan whose saved progress holds a masked password now picks up where it stopped after an update, instead of starting again at pass 1 because some file in the code is named after a value Ghost Architect&trade; Local masks. Ghost Architect&trade; Local now reads the saved findings themselves. Besides the reasons that stay as before, saved progress is set aside only when a finding in it names a file of the code by a masked name the model was given in full, names a file the code does not have, or reads differently once masked. The saved progress an OWASP Juice Shop scan left at pass 205 of 252, kept as evidence and checked against the same code, now picks up at pass 206. Nothing sent to the model and nothing in a report changes, and a masked value never reaches a saved file.</p>
