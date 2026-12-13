@@ -121,6 +121,10 @@
         <pre class="code"><code>Get-FileHash -Algorithm SHA256 ghost-architect-local-8.1.77.tgz</code></pre>
         <p>Expected for 8.1.77:</p>
         <div class="sha"><p class="hash">88671acfa1e793c5d29b5eac7bb0f0c3fa9abc93546b479a9104f3d91606ec94</p></div>
+        <p>Downloaded it with Safari on a Mac? By default, Safari unzips the download for you, so your Downloads folder holds <code>ghost-architect-local-8.1.77.tar</code> and the <code>.tgz</code> is in the Trash. Nothing is wrong with the file. Check the <code>.tar</code> instead:</p>
+        <pre class="code"><code>shasum -a 256 ghost-architect-local-8.1.77.tar</code></pre>
+        <p>Expected for the 8.1.77 <code>.tar</code>:</p>
+        <div class="sha"><p class="hash" id="sha-tar">8d56713bcaab92903445b71cea0f711825e926bf0831aeabc5ec43a82aedb293</p></div>
         <div class="callout amber"><p>If the hash does not match, stop. Do not install it. Email support@ghostarchitect.dev with what you got.</p></div>
       </div>
     </div>
@@ -141,11 +145,12 @@
     <h2>3. Install</h2>
     <div class="prose">
       <p>Everything happens inside the directory you unpack. Keep that directory; the global <code>ghost</code> command links into it rather than copying it.</p>
-      <pre><code>tar -xzf ghost-architect-local-8.1.77.tgz
+      <pre><code>tar -xf ghost-architect-local-8.1.77.tgz
 cd package
 bash install/setup.sh              # macOS
 sudo bash install/setup-linux.sh   # Linux
 .\install\setup.ps1                 # Windows, elevated PowerShell</code></pre>
+      <p>Downloaded it with Safari? Unpack the <code>.tar</code> it left instead: <code>tar -xf ghost-architect-local-8.1.77.tar</code>. <code>tar -xf</code> unpacks either file.</p>
       <p>The installer tells you what it changes on your machine before it changes it, and INSTALL.md, in the directory you just unpacked, is the authoritative list. Re-running the installer is the supported upgrade path: your service account, data root and signing key are left alone.</p>
     </div>
   </section>
