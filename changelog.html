@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.77, December 12, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.78, December 14, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.78</span>
+      <span class="release-date">December 14, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">Large updates finish on slow connections and modest machines</h2>
+    <p class="release-lede">8.1.78 -- Ghost Architect&trade; Local now keeps an update download going as long as data is still arriving, unpacks the update on disk instead of in memory, and checks for free disk space before it changes anything. An update download is stopped only when no data has arrived for 60 seconds, or after two hours in all, rather than after 60 seconds in all, so a large release on a slow connection finishes instead of failing partway. The update is unpacked once, as it streams, to a working file on disk and installed from there, so a large package no longer needs well over a gigabyte of memory. Before anything is changed, the update checks that the temp and install folders have room (about six times the package, or ten times when they share one drive) and says plainly when they do not, leaving the install exactly as it was.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.77</span>
       <span class="release-date">December 12, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">The Mac installer says when the services did not start</h2>
     <p class="release-lede">8.1.77 -- Ghost Architect&trade; Local now reports the portal and scheduler as started on a Mac only when macOS lists them, and hubs paired again by name no longer raise false silence alerts about their old pairings. When macOS does not start the background services, the installer says which one, what macOS said and how to start it, instead of reporting them installed and started. It offers the Mac's network name ending in .local as the hub hostname, so other machines can find the hub. A pairing removed from a hub is no longer watched for silence, and a peer takes the hub's settings and succession record again over the hub's new pairing. A peer hub that is still paired and goes quiet is reported as before.</p>
