@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.78, December 14, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.79, December 14, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
-      <span class="release-version">8.1.78</span>
+      <span class="release-version">8.1.79</span>
       <span class="release-date">December 14, 2026</span>
       <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">Scans fit the memory of the machine they run on</h2>
+    <p class="release-lede">8.1.79 -- Ghost Architect&trade; Local now sizes each scan's context window to what fits beside the model in this machine's graphics memory, so a small machine keeps running smoothly while it scans. When the model runs on the same machine and its graphics memory can be read (an NVIDIA card, or an Apple silicon Mac), a scan plans for the largest context window whose room fits beside the model, instead of the model's whole advertised window. On an 8 GB Mac that keeps the model on the GPU and the portal responsive during a scan, where before the machine could run out of memory and stop responding. Every place that shows the window says when it was limited to fit and by how much. A model server on another machine, an Ollama cloud model, and installs that turn the fit off with fitWindowToGpu: false plan for the whole window as before, and contextCeiling still lowers it further.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
+      <span class="release-version">8.1.78</span>
+      <span class="release-date">December 14, 2026</span>
     </div>
     <h2 class="release-headline">Large updates finish on slow connections and modest machines</h2>
     <p class="release-lede">8.1.78 -- Ghost Architect&trade; Local now keeps an update download going as long as data is still arriving, unpacks the update on disk instead of in memory, and checks for free disk space before it changes anything. An update download is stopped only when no data has arrived for 60 seconds, or after two hours in all, rather than after 60 seconds in all, so a large release on a slow connection finishes instead of failing partway. The update is unpacked once, as it streams, to a working file on disk and installed from there, so a large package no longer needs well over a gigabyte of memory. Before anything is changed, the update checks that the temp and install folders have room (about six times the package, or ten times when they share one drive) and says plainly when they do not, leaving the install exactly as it was.</p>
