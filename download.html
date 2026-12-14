@@ -155,6 +155,18 @@ sudo bash install/setup-linux.sh   # Linux
     </div>
   </section>
 
+  <section class="band" id="no-internet">
+    <h2>Updating a hub with no internet connection</h2>
+    <div class="prose">
+      <p>A hub that cannot reach us updates from files you carry to it. On a machine that can reach us, download two files: the package, and its manifest, which holds the SHA-256 and signature the update checks.</p>
+      <p><a href="https://ghostarchitect.dev/api/ghost-local/manifest">Download the manifest for Ghost Architect&trade; Local 8.1.78</a> (it saves as <code>ghost-architect-local-8.1.78.tgz.manifest.json</code>).</p>
+      <p>Keep the package as the <code>.tgz</code> file. Safari unzips it to a <code>.tar</code> by default, and the <code>.tar</code> does not match the signature: take the <code>.tgz</code> back from the Trash, or download it with another browser.</p>
+      <p>Copy both files into one folder on the hub, keep their names, and run:</p>
+      <pre><code>ghost --install-update /path/to/ghost-architect-local-8.1.78.tgz</code></pre>
+      <p>The update checks the package against the manifest&rsquo;s SHA-256 and signature before it changes anything, and installs nothing that does not match.</p>
+    </div>
+  </section>
+
   <section class="band">
     <h2>4. First run, and keeping it</h2>
     <div class="prose">
