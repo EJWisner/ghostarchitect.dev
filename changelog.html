@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.80, December 15, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.81, December 15, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
-      <span class="release-version">8.1.80</span>
+      <span class="release-version">8.1.81</span>
       <span class="release-date">December 15, 2026</span>
       <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">A Recon says only what the code shows</h2>
+    <p class="release-lede">8.1.81 -- Ghost Architect&trade; Local now checks what its planning model writes against your files before a Recon is printed. A starting point or high-risk area must be a file or folder in your codebase, and a sentence that contradicts what Ghost's code counted, or that sizes your codebase in words, is left out. The report says what was left out and why. Configuration files are now recognized for every ecosystem, not only Magento's, so a Recon no longer tells you a project with a composer.json or package.json has no configuration.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
+      <span class="release-version">8.1.80</span>
+      <span class="release-date">December 15, 2026</span>
     </div>
     <h2 class="release-headline">Updating a hub with no internet connection now works</h2>
     <p class="release-lede">8.1.80 -- Ghost Architect&trade; Local hubs that never touch the internet can now be updated from a file, with the same signature check as an online update. Every release's manifest, the small file that carries its SHA-256 and signature, is now published beside it, and the download page shows how to carry the package and its manifest to a hub with no internet connection. The update checks the package against the manifest before anything changes and refuses anything that does not match. Every place the product shows the command now names the real file and where its manifest is, and a manifest for another release is named as such instead of being reported as a damaged package.</p>
