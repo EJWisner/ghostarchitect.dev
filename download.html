@@ -145,11 +145,20 @@
     <h2>3. Install</h2>
     <div class="prose">
       <p>Everything happens inside the directory you unpack. Keep that directory; the global <code>ghost</code> command links into it rather than copying it.</p>
+      <p><strong>macOS</strong>, in the folder you downloaded to:</p>
       <pre><code>tar -xf ghost-architect-local-8.1.84.tgz
 cd package
-bash install/setup.sh              # macOS
-sudo bash install/setup-linux.sh   # Linux
-.\install\setup.ps1                 # Windows, elevated PowerShell</code></pre>
+bash install/setup.sh</code></pre>
+      <p><strong>Linux</strong>: the hub runs as its own service account, which cannot read a home folder, so the product is unpacked under <code>/opt</code>. From the folder you downloaded to:</p>
+      <pre><code>sudo mkdir -p -m 0755 /opt/ghost-architect-local
+sudo tar -xf ghost-architect-local-8.1.84.tgz -C /opt/ghost-architect-local --strip-components=1
+cd /opt/ghost-architect-local
+sudo bash install/setup-linux.sh</code></pre>
+      <p>The code you scan has to be readable by that account too, so keep it outside your home folder (for example under <code>/srv</code>). Reports are kept by the hub: open them on the portal's Reports page.</p>
+      <p><strong>Windows</strong>, in an elevated PowerShell, in the folder you downloaded to:</p>
+      <pre><code>tar -xf ghost-architect-local-8.1.84.tgz
+cd package
+.\install\setup.ps1</code></pre>
       <p>Downloaded it with Safari? Unpack the <code>.tar</code> it left instead: <code>tar -xf ghost-architect-local-8.1.84.tar</code>. <code>tar -xf</code> unpacks either file.</p>
       <p>The installer tells you what it changes on your machine before it changes it, and INSTALL.md, in the directory you just unpacked, is the authoritative list. Re-running the installer is the supported upgrade path: your service account, data root and signing key are left alone.</p>
     </div>
