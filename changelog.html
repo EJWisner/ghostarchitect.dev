@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.89, December 18, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.90, December 18, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
-      <span class="release-version">8.1.89</span>
+      <span class="release-version">8.1.90</span>
       <span class="release-date">December 18, 2026</span>
       <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">Findings that share a title are all written up</h2>
+    <p class="release-lede">8.1.90 -- A Ghost Architect&trade; Local report no longer stops writing up findings when several of them share a title. When the same defect turns up in many files, each finding carries the same title. The check that stops a model repeating itself took those for a model going round and stopped the report step early. Every finding was still in the report, but the written account after the first was cut short. The report step and the finding write-ups now tell that check which files their findings cite, so a finding in a file not yet written up is new content. A model that really does go round, or names a file it was never given, is still stopped.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
+      <span class="release-version">8.1.89</span>
+      <span class="release-date">December 18, 2026</span>
     </div>
     <h2 class="release-headline">Page 1 and the email give the whole count of removed findings</h2>
     <p class="release-lede">8.1.89 -- A Ghost Architect&trade; Local report and its email now give one count of the findings the checks removed, wherever they mention it. When the findings source verification removed are only part of what the checks removed, the note under a report's title says so and gives the whole count, and the report lists each one at its end with why. A Points of Interest scan's completion email gives the same count. The terminal and a scheduled scan's summary also name a Conflict finding the check dismissed as not a conflict, so every finding they count is accounted for.</p>
