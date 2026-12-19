@@ -539,3 +539,4 @@ nav.ga-nav .ga-nav-links { flex-wrap: nowrap; min-width: 0; }
 .wt-in-hero { margin: 1.6rem auto 0.4rem; text-align: left; max-width: 980px; }
 .wt-in-hero .label { margin-bottom: 0.6rem; }
 .wt-in-hero .wt-sub { margin: 0 0 1rem; }
+.wt-hook { font-size: clamp(1.6rem, 3.4vw, 2.6rem); letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 1rem; color: var(--text); }
