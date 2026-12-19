@@ -540,3 +540,4 @@ nav.ga-nav .ga-nav-links { flex-wrap: nowrap; min-width: 0; }
 .wt-in-hero .label { margin-bottom: 0.6rem; }
 .wt-in-hero .wt-sub { margin: 0 0 1rem; }
 .wt-hook { font-size: clamp(1.6rem, 3.4vw, 2.6rem); letter-spacing: -0.025em; line-height: 1.15; margin: 0 0 1rem; color: var(--text); }
+.wt-hook-sub { font-size: clamp(1.05rem, 1.7vw, 1.3rem); color: var(--accent2); margin: -0.3rem 0 1.2rem; font-weight: 500; }
