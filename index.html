@@ -116,7 +116,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
   <link rel="stylesheet" href="assets/ga-nav.css?v=20260920b" />
-  <link rel="stylesheet" href="site.css?v=20261219z" />
+  <link rel="stylesheet" href="site.css?v=20261219za" />
   <style>
     /* The field report band (kept from the live page). */
     .field-report { background: rgba(10, 10, 15, 0.94); border-top: 1px solid rgba(0, 191, 216, 0.45); border-bottom: 1px solid rgba(0, 191, 216, 0.45); box-shadow: 0 0 48px rgba(0, 191, 216, 0.12) inset; padding: 2.6rem 1.5rem; position: relative; }
@@ -490,8 +490,14 @@
   var chips = document.querySelectorAll('.wt-chip');
   for (var c = 0; c < chips.length; c++) chips[c].addEventListener('click', function () {
     var v = this.closest('.wt-pane').querySelector('video'), t = parseFloat(this.getAttribute('data-t'));
-    var go = function () { try { v.currentTime = t; } catch (e) {} v.play && v.play(); };
+    var me = this; var go = function () { try { v.currentTime = t; } catch (e) {} v.play && v.play(); me.blur(); };
     if (v.readyState >= 1) go(); else { v.preload = 'metadata'; v.addEventListener('loadedmetadata', go, { once: true }); v.load(); }
+  });
+  var vids = document.querySelectorAll('.wt-video');
+  for (var k = 0; k < vids.length; k++) vids[k].addEventListener('timeupdate', function () {
+    var cs = this.closest('.wt-pane').querySelectorAll('.wt-chip'), t = this.currentTime, cur = 0;
+    for (var i = 0; i < cs.length; i++) if (t + 0.25 >= parseFloat(cs[i].getAttribute('data-t'))) cur = i;
+    for (var j = 0; j < cs.length; j++) cs[j].classList.toggle('on', j === cur);
   });
   show('mac');
 })();
