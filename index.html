@@ -163,7 +163,7 @@
         <p class="wt-hook-sub">No server rooms. No six-figure hardware. No months of consultants. Below we show it on an ordinary Mac, an ordinary Linux machine and, believe it or not, a Surface tablet.</p>
         <p class="label">// watch it install, start to finish: three real installs</p>
       <p class="wt-sub">Three real installs, not a demo reel. The long scan is sped up; the clock in the corner is not, so you see how long each step really took on that machine. No code left any of them.</p>
-      <div class="wt-tabs" role="tablist" aria-label="Choose your system"><button type="button" role="tab" class="wt-tab" data-os="windows" aria-selected="false">Windows</button><button type="button" role="tab" class="wt-tab" data-os="mac" aria-selected="false">macOS</button><button type="button" role="tab" class="wt-tab" data-os="linux" aria-selected="false">Linux</button></div>
+      <div class="wt-tabs" role="tablist" aria-label="Choose your system"><button type="button" role="tab" class="wt-tab" data-os="mac" aria-selected="false">macOS</button><button type="button" role="tab" class="wt-tab" data-os="linux" aria-selected="false">Linux</button><button type="button" role="tab" class="wt-tab" data-os="windows" aria-selected="false">Windows</button></div>
       <div class="wt-pane" data-os="windows" hidden>
         <video class="wt-video" controls playsinline preload="none" poster="assets/walkthrough/windows-poster.jpg">
           <source src="assets/walkthrough/windows.mp4" type="video/mp4" />
@@ -493,7 +493,7 @@
     var go = function () { try { v.currentTime = t; } catch (e) {} v.play && v.play(); };
     if (v.readyState >= 1) go(); else { v.preload = 'metadata'; v.addEventListener('loadedmetadata', go, { once: true }); v.load(); }
   });
-  show(os);
+  show('mac');
 })();
 </script>
 </body>
