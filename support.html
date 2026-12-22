@@ -141,7 +141,7 @@
             "name": "How do I verify the tarball before I install it?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The file is about to become a global command on your machine, so check it first: shasum -a 256 ghost-architect-local-8.1.91.tgz On Windows PowerShell: Get-FileHash -Algorithm SHA256 ghost-architect-local-8.1.91.tgz Expected for 8.1.91: c17f7be6b75d459bdcf9ae7f9c611b5621e28e756fec4ae9750355c9288b0bbe If the hash does not match, stop. Do not install it. Email support@ghostarchitect.dev with what you got."
+              "text": "The file is about to become a global command on your machine, so check it first: shasum -a 256 ghost-architect-local-8.1.92.tgz On Windows PowerShell: Get-FileHash -Algorithm SHA256 ghost-architect-local-8.1.92.tgz Expected for 8.1.92: 4752473e597a4bf04ae3f3a71bd4aa94aa7cffc9c071de3d0c942193d67dcfd2 If the hash does not match, stop. Do not install it. Email support@ghostarchitect.dev with what you got."
             }
           },
           {
@@ -351,10 +351,10 @@
       <p>Local is delivered directly by us, not through a public package registry. Fill in the form on the <a href="download.html">download page</a> and the download link is emailed to you straight away.</p>
       <h3>How do I verify the tarball before I install it?</h3>
       <p>The file is about to become a global command on your machine, so check it first:</p>
-      <pre><code>shasum -a 256 ghost-architect-local-8.1.91.tgz</code></pre>
-      <p>On Windows PowerShell: <code>Get-FileHash -Algorithm SHA256 ghost-architect-local-8.1.91.tgz</code></p>
-      <p>Expected for 8.1.91: <code>c17f7be6b75d459bdcf9ae7f9c611b5621e28e756fec4ae9750355c9288b0bbe</code></p>
-      <p>Downloaded it with Safari on a Mac? By default, Safari unzips the download for you, so you have <code>ghost-architect-local-8.1.91.tar</code> and the <code>.tgz</code> is in the Trash. Check the <code>.tar</code> with <code>shasum -a 256 ghost-architect-local-8.1.91.tar</code>. Expected for the 8.1.91 <code>.tar</code>: <code id="sha-tar">12c13d67d1e04e574a996f8a744c28e370fcf12d2cf4d8090f6173ec0f5a131a</code></p>
+      <pre><code>shasum -a 256 ghost-architect-local-8.1.92.tgz</code></pre>
+      <p>On Windows PowerShell: <code>Get-FileHash -Algorithm SHA256 ghost-architect-local-8.1.92.tgz</code></p>
+      <p>Expected for 8.1.92: <code>4752473e597a4bf04ae3f3a71bd4aa94aa7cffc9c071de3d0c942193d67dcfd2</code></p>
+      <p>Downloaded it with Safari on a Mac? By default, Safari unzips the download for you, so you have <code>ghost-architect-local-8.1.92.tar</code> and the <code>.tgz</code> is in the Trash. Check the <code>.tar</code> with <code>shasum -a 256 ghost-architect-local-8.1.92.tar</code>. Expected for the 8.1.92 <code>.tar</code>: <code id="sha-tar">d2493b9947ff6f8ec7037b87b25821714eeab031fb1c8333c160c4f051630bcf</code></p>
       <p>If the hash does not match, stop. Do not install it. Email <a href="mailto:support@ghostarchitect.dev">support@ghostarchitect.dev</a> with what you got.</p>
     </div>
   </section>
@@ -377,12 +377,12 @@
     <h2 class="eyebrow">// installing</h2>
     <div class="prose">
       <p>Everything happens inside the directory you unpack. Keep that directory: the global <code>ghost</code> command links into it rather than copying it.</p>
-      <pre><code>tar -xf ghost-architect-local-8.1.91.tgz
+      <pre><code>tar -xf ghost-architect-local-8.1.92.tgz
 cd package
 bash install/setup.sh              # macOS
 sudo bash install/setup-linux.sh   # Linux
 .\install\setup.ps1                # Windows, elevated PowerShell</code></pre>
-      <p>Downloaded it with Safari? Unpack the <code>.tar</code> it left instead: <code>tar -xf ghost-architect-local-8.1.91.tar</code>. <code>tar -xf</code> unpacks either file.</p>
+      <p>Downloaded it with Safari? Unpack the <code>.tar</code> it left instead: <code>tar -xf ghost-architect-local-8.1.92.tar</code>. <code>tar -xf</code> unpacks either file.</p>
       <p>The installer tells you what it changes on your machine before it changes it, and the full guide, <code>INSTALL.md</code>, is in the directory you just unpacked.</p>
       <h3>How do I upgrade?</h3>
       <p>Re-running the installer is the supported upgrade path. Your service account, data root and signing key are left alone.</p>

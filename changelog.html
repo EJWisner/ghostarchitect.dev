@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.91, December 19, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.1.92, December 22, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.1.92</span>
+      <span class="release-date">December 22, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">On Windows, plain ghost works in PowerShell</h2>
+    <p class="release-lede">8.1.92 -- Windows customers can now type ghost in PowerShell, and an answer typed at a yes or no question is never lost. Windows PowerShell refused to run ghost under its default script setting, so customers had to type ghost.cmd. The installer now removes the one launcher file PowerShell refused, without reading or changing any Windows security setting, and ghost.cmd keeps working too. On a Windows console, an answer typed at a yes or no question after a scan could be lost. Every such question now hears the first key. The Windows installer also reads menu numbers reliably, wraps its lines at words, keeps its window title and names the account it installs as. The Windows installer now shows one progress bar for a model download, in the same gigabytes as the model menu. A failed download names the server it could not reach and why, in a line or two. Clicking in the setup window no longer pauses it, and Ctrl+V pastes an answer.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.1.91</span>
       <span class="release-date">December 19, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">Updating a Linux hub now backs up the hub's own data</h2>
     <p class="release-lede">8.1.91 -- On a Linux hub, sudo ghost --update now checks and backs up the hub's real data before it installs anything. A Linux hub runs as its own service account. Until now, an update run with sudo looked in root's home folder instead, so it checked for running scans and made its safety backup in the wrong place, and the hub's own data was not backed up before the update. The update now finds the hub's account and data folder the way the hub's services do, works with that data as that account, and uses root only to write the installed files. If it cannot reach the hub's data safely, it stops before changing anything and says why in one sentence.</p>
