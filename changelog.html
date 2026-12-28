@@ -90,15 +90,26 @@
 <div class="log-col log-local" id="local">
   <div class="log-head">
     <div class="log-eyebrow">Ghost Architect&trade; Local &middot; your hardware <span class="log-new">NEW</span></div>
-    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.2.1, December 27, 2026. <a href="download.html">Request the download.</a></p>
+    <p>Delivered by us as a tarball with a published SHA-256 and installed on machines you own; not on npm. The model runs on your hardware. Latest 8.2.2, December 28, 2026. <a href="download.html">Request the download.</a></p>
   </div>
 
 <section class="section">
   <div class="release-card current">
     <div class="release-meta">
+      <span class="release-version">8.2.2</span>
+      <span class="release-date">December 28, 2026</span>
+      <span class="release-badge">Latest</span>
+    </div>
+    <h2 class="release-headline">Your machines know their own hub</h2>
+    <p class="release-lede">8.2.2 -- The machines that hold your code should trust only each other. With this release every machine knows its hub by the hub's own key, so no other paired machine can redirect your alerts or step in as the hub. A file planted in a project can no longer stop a scan. We tested every pattern Ghost reads code with against text made to jam it, and rewrote the ones that could be slowed. More kinds of keys are masked before anything reads them: a header written as a name and a value apart, a private key without its first line, and a registry login. Your audit log now names the API key that acted, so you can answer who did what without guessing.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="release-card">
+    <div class="release-meta">
       <span class="release-version">8.2.1</span>
       <span class="release-date">December 27, 2026</span>
-      <span class="release-badge">Latest</span>
     </div>
     <h2 class="release-headline">Magento defects, proven by code</h2>
     <p class="release-lede">8.2.1 -- An admin page that asks for no permission is a door any admin user can open. Ghost Architect&trade; Local now finds these in your Magento code by itself, with the file and the line, so you can close them before somebody walks through. It also finds permissions that no role can be given, and amounts of money cut to whole cents instead of rounded. No AI model is asked, so there is nothing to second-guess. It works on a folder, a ZIP file or a GitHub repository. Text planted in a project can no longer steer any scan or answer. That now holds in every mode, from Blast Radius to Chat. Your numbers are fairer too. A finding that was only worded differently no longer counts as a fix, and quiet hours you set hold at once.</p>
